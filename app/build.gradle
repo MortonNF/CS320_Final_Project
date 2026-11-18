@@ -11,8 +11,6 @@ repositories {
 dependencies {
     // Use JUnit test framework.
     testImplementation libs.junit
-
-
     implementation libs.guava
 
     // MongoDB Java Driver
@@ -29,7 +27,7 @@ java {
 // JavaFX configuration
 javafx {
     version = '23'
-    modules = [ 'javafx.controls', 'javafx.fxml']
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
 }
 
 // Application configuration
