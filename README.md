@@ -66,3 +66,6 @@ Pressing the UPDATE button AFTER select a movie with your mouse from the table w
 Pressing the DELETE button AFTER selecting a movie with your mouse from the table will delete that document from the collection.
 
 All CRUD operations, minus the READ, will be reflected on the online database.
+
+
+**AI Use Disclosure:** I used ChatGPT to help me build the application since I have never previously used JavaFX. It helped mainly with the Movie_App.java, and with troubleshooting other issues, usually related to JavaFX library items in my other classes.
