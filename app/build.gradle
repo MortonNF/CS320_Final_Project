@@ -14,7 +14,7 @@ dependencies {
     implementation libs.guava
 
     // MongoDB Java Driver
-    implementation 'org.mongodb:mongodb-driver-sync:5.6.1'
+    implementation 'org.mongodb:mongodb-driver-sync:5.15.0'
 }
 
 // Java configuration
@@ -33,4 +33,9 @@ javafx {
 // Application configuration
 application {
     mainClass = 'org.example.Main'
+}
+
+tasks.register('testMongoConnection', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'org.example.MongoDBConnectionTest'
 }
